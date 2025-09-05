@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Branch Network Implementation - Fady Bottros Samir</title>
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">FB</div>
+            <ul>
+                <li><a href="../../index.html#about">About</a></li>
+                <li><a href="../../index.html#education">Education</a></li>
+                <li><a href="../../index.html#certifications">Certifications</a></li>
+                <li><a href="../../index.html#skills">Skills</a></li>
+                <li><a href="../../index.html#experience">Experience</a></li>
+                <li><a href="../../index.html#projects" class="active">Projects</a></li>
+                <li><a href="../../index.html#events">Events</a></li>
+                <li><a href="../../index.html#manifesto">Manifesto</a></li>
+                <li><a href="../../index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="darkModeToggle" class="control-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="../../index.html" class="control-btn" id="backToHome">
+                    <i class="fas fa-home"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Project Hero Section -->
+    <section class="project-hero networking">
+        <div class="project-hero-content">
+            <div class="project-badge">
+                <i class="fas fa-network-wired"></i>
+                <span>Networking</span>
+            </div>
+            <h1>Branch Network Implementation</h1>
+            <p class="project-subtitle">CCNA Course Final Project</p>
+            <div class="project-meta">
+                <span><i class="fas fa-calendar"></i> 2024</span>
+                <span><i class="fas fa-university"></i> Istituto Tecnico Industriale Salesiano - Don Bosco</span>
+                <span><i class="fas fa-network-wired"></i> Cisco Networking</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <main class="project-main">
+        <div class="project-container">
+            <!-- Project Overview -->
+            <section class="project-section" data-aos="fade-up">
+                <h2>Project Overview</h2>
+                <div class="section-content">
+                    <p>This comprehensive network implementation project demonstrates advanced networking concepts
+                        learned through the CCNA curriculum. The project involved designing and implementing a complete
+                        network infrastructure for a multi-branch company, incorporating routing, switching, VLANs, and
+                        security protocols.</p>
+
+                    <div class="project-stats">
+                        <div class="stat">
+                            <i class="fas fa-building"></i>
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">Branch Offices</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-server"></i>
+                            <span class="stat-number">8</span>
+                            <span class="stat-label">Network Devices</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-ethernet"></i>
+                            <span class="stat-number">15</span>
+                            <span class="stat-label">VLANs</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-shield-alt"></i>
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Security</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project Goals and Implementation -->
+            <section class="project-section" data-aos="fade-up">
+                <h2>Project Goals and Implementation</h2>
+                <div class="section-content">
+                    <ol>
+                        <li><b>Basic Configurations:</b> Configured routers and switches with initial settings
+                            (hostname, IP addresses, security settings).</li>
+                        <li><b>Spanning Tree Protocol (STP) Analysis:</b> Verified the spanning tree configuration for
+                            network 17.0.0.0. Root switch identified and documented. Designated ports, root ports, and
+                            blocked ports analyzed on non-root switches.</li>
+                        <li><b>VTP and VLAN Setup:</b> Set up Switch Aswan as the VTP server, managing VLANs (IT, HR,
+                            Server). Configured VLAN interfaces on Switch Aswan Client for each department.</li>
+                        <li><b>Inter-VLAN Connectivity:</b> Ensured full PC communication across all networks using VLAN
+                            routing.</li>
+                        <li><b>Backup Configurations and IOS Files:</b> Backed up router and switch configurations and
+                            IOS files to a TFTP server.</li>
+                        <li><b>Secure Remote Access:</b> Enabled SSH-only remote access on all routers and switches.
+                        </li>
+                        <li><b>Traffic Filtering:</b> Applied an ACL to block network 16.0.0.0 from accessing the HTTP
+                            server (21.0.0.2).</li>
+                    </ol>
+                </div>
+            </section>
+            <section class="project-section" data-aos="fade-up">
+                <h2>Technologies and Protocols Used</h2>
+                <div class="section-content">
+                    <ul>
+                        <li>Routing Protocols: Static routing and VLAN routing</li>
+                        <li>Switching Technologies: STP, VTP, and VLAN configurations</li>
+                        <li>Remote Access: SSH for secure management</li>
+                        <li>Access Control: ACLs for traffic filtering</li>
+                        <li>Backup Management: TFTP server for saving configurations and IOS backups</li>
+                    </ul>
+                </div>
+            </section>
+            <section class="project-section" data-aos="fade-up">
+                <h2>Key Achievements</h2>
+                <div class="section-content">
+                    <ul>
+                        <li>Achieved seamless interconnectivity, security, and reliability across the network</li>
+                        <li>Resolved real-world network challenges and enhanced skills in routing, switching, and
+                            network security</li>
+                        <li>Successfully applied theoretical concepts to a practical scenario</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Network Architecture -->
+            <section class="project-section" data-aos="fade-up">
+                <h2>Network Architecture</h2>
+                <div class="section-content">
+                    <div class="architecture-diagram">
+                        <h3>Network Topology</h3>
+                        <div class="network-diagram">
+                            <div class="network-level">
+                                <div class="network-device core">
+                                    <i class="fas fa-server"></i>
+                                    <span>Core Router</span>
+                                </div>
+                            </div>
+                            <div class="network-connections">
+                                <div class="connection-line"></div>
+                                <div class="connection-line"></div>
+                                <div class="connection-line"></div>
+                            </div>
+                            <div class="network-level">
+                                <div class="network-device distribution">
+                                    <i class="fas fa-network-wired"></i>
+                                    <span>Layer 3 Switch</span>
+                                </div>
+                                <div class="network-device distribution">
+                                    <i class="fas fa-network-wired"></i>
+                                    <span>Layer 3 Switch</span>
+                                </div>
+                                <div class="network-device distribution">
+                                    <i class="fas fa-network-wired"></i>
+                                    <span>Layer 3 Switch</span>
+                                </div>
+                            </div>
+                            <div class="network-connections">
+                                <div class="connection-line"></div>
+                                <div class="connection-line"></div>
+                                <div class="connection-line"></div>
+                            </div>
+                            <div class="network-level">
+                                <div class="network-device access">
+                                    <i class="fas fa-ethernet"></i>
+                                    <span>Layer 2 Switch</span>
+                                </div>
+                                <div class="network-device access">
+                                    <i class="fas fa-ethernet"></i>
+                                    <span>Layer 2 Switch</span>
+                                </div>
+                                <div class="network-device access">
+                                    <i class="fas fa-ethernet"></i>
+                                    <span>Layer 2 Switch</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Key Features -->
+            <section class="project-section" data-aos="fade-up">
+                <h2>Key Features</h2>
+                <div class="section-content">
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-route"></i>
+                            </div>
+                            <h3>Dynamic Routing</h3>
+                            <p>Implemented OSPF and EIGRP routing protocols for optimal path selection and redundancy.
+                            </p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <h3>VLAN Segmentation</h3>
+                            <p>Created multiple VLANs for different departments and security zones with proper
+                                inter-VLAN routing.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Security Implementation</h3>
+                            <p>Configured ACLs, port security, and VPN tunnels for secure communication between
+                                branches.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h3>Redundancy & Failover</h3>
+                            <p>Implemented HSRP and VRRP for high availability and automatic failover capabilities.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <h3>Network Management</h3>
+                            <p>Configured SNMP monitoring and logging for comprehensive network management and
+                                troubleshooting.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-expand-arrows-alt"></i>
+                            </div>
+                            <h3>Scalable Design</h3>
+                            <p>Designed a modular architecture that can easily accommodate future growth and additional
+                                branches.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technical Implementation -->
+            <section class="project-section" data-aos="fade-up">
+                <h2>Technical Implementation</h2>
+                <div class="section-content">
+                    <div class="tech-stack">
+                        <h3>Technology Stack</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Cisco Routers</span>
+                            <span class="tech-tag">Layer 2 Switches</span>
+                            <span class="tech-tag">Layer 3 Switches</span>
+                            <span class="tech-tag">OSPF</span>
+                            <span class="tech-tag">EIGRP</span>
+                            <span class="tech-tag">VLANs</span>
+                            <span class="tech-tag">ACLs</span>
+                            <span class="tech-tag">HSRP</span>
+                            <span class="tech-tag">VPN</span>
+                            <span class="tech-tag">SNMP</span>
+                        </div>
+                    </div>
+
+                    <div class="configuration-examples">
+                        <h3>Configuration Examples</h3>
+                        <div class="config-blocks">
+                            <div class="config-block">
+                                <h4>VLAN Configuration</h4>
+                                <pre><code>vlan 10
+ name Management
+vlan 20
+ name Sales
+vlan 30
+ name IT
+vlan 40
+ name Guest
+
+interface GigabitEthernet0/1
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast</code></pre>
+                            </div>
+                            <div class="config-block">
+                                <h4>OSPF Configuration</h4>
+                                <pre><code>router ospf 1
+ router-id 1.1.1.1
+ network 192.168.1.0 0.0.0.255 area 0
+ network 10.0.0.0 0.255.255.255 area 0
+ passive-interface default
+ no passive-interface GigabitEthernet0/0</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project Gallery -->
+            <section class="project-section" data-aos="fade-up">
+                <h2>Project Gallery</h2>
+                <div class="section-content">
+                    <div class="project-gallery">
+                        <div class="gallery-item">
+                            <img src="Project.PNG" alt="Network Topology Diagram">
+                            <div class="gallery-overlay">
+                                <h4>Network Topology</h4>
+                                <p>Complete network design and device placement</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="../projects/1737840005150.jpg" alt="Cisco Packet Tracer">
+                            <div class="gallery-overlay">
+                                <h4>Packet Tracer Simulation</h4>
+                                <p>Network simulation and testing environment</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="../projects/pixlr-image-generator-2b936b3b-436d-4f22-9f3b-899f73b820d9.png"
+                                alt="Configuration Screenshots">
+                            <div class="gallery-overlay">
+                                <h4>Device Configuration</h4>
+                                <p>Router and switch configuration screenshots</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Downloads -->
+            <section class="project-section" data-aos="fade-up">
+                <h2>Downloads & Resources</h2>
+                <div class="section-content">
+                    <div class="downloads-grid">
+                        <div class="download-item">
+                            <div class="download-icon">
+                                <i class="fas fa-file-code"></i>
+                            </div>
+                            <div class="download-info">
+                                <h4>Packet Tracer File</h4>
+                                <p>Complete network simulation file for Cisco Packet Tracer</p>
+                                <a href="#" class="download-btn">
+                                    <i class="fas fa-download"></i>
+                                    Download .pkt
+                                </a>
+                            </div>
+                        </div>
+                        <div class="download-item">
+                            <div class="download-icon">
+                                <i class="fas fa-file-pdf"></i>
+                            </div>
+                            <div class="download-info">
+                                <h4>Project Report</h4>
+                                <p>Detailed project documentation and analysis</p>
+                                <a href="#" class="download-btn">
+                                    <i class="fas fa-download"></i>
+                                    Download PDF
+                                </a>
+                            </div>
+                        </div>
+                        <div class="download-item">
+                            <div class="download-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <div class="download-info">
+                                <h4>Configuration Files</h4>
+                                <p>All router and switch configuration files</p>
+                                <a href="#" class="download-btn">
+                                    <i class="fas fa-download"></i>
+                                    Download ZIP
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Learning Outcomes -->
+            <section class="project-section" data-aos="fade-up">
+                <h2>Learning Outcomes</h2>
+                <div class="section-content">
+                    <div class="outcomes-list">
+                        <div class="outcome-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Network Design</h4>
+                                <p>Mastered the principles of hierarchical network design and best practices</p>
+                            </div>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Protocol Implementation</h4>
+                                <p>Gained hands-on experience with routing protocols and their configuration</p>
+                            </div>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Security Concepts</h4>
+                                <p>Learned to implement network security measures and access controls</p>
+                            </div>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Troubleshooting</h4>
+                                <p>Developed skills in network troubleshooting and performance optimization</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Fady Bottros Samir. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="../../index.html">Back to Portfolio</a>
+                <a href="../../index.html#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ (OOP) School Educational System - Fady Bottros Samir</title>
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">FB</div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul id="navMenu">
+                <li><a href="../../index.html#about">About</a></li>
+                <li><a href="../../index.html#education">Education</a></li>
+                <li><a href="../../index.html#certifications">Certifications</a></li>
+                <li><a href="../../index.html#skills">Skills</a></li>
+                <li><a href="../../index.html#experience">Experience</a></li>
+                <li><a href="../../index.html#projects" class="active">Projects</a></li>
+                <li><a href="../../index.html#events">Events</a></li>
+                <li><a href="../../index.html#manifesto">Manifesto</a></li>
+                <li><a href="../../index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="darkModeToggle" class="control-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="../../index.html" class="control-btn" id="backToHome">
+                    <i class="fas fa-home"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Project Hero Section -->
+    <section class="project-hero programming" data-aos="fade-up">
+        <div class="project-container">
+            <div class="project-badge programming">
+                <i class="fas fa-code"></i>
+                <span>Programming</span>
+            </div>
+            <h1>C++ (OOP) School Educational System</h1>
+            <p class="project-subtitle">Academic Management System</p>
+            <div class="project-meta">
+                <div class="meta-item">
+                    <i class="fas fa-calendar"></i>
+                    <span>2024</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fas fa-building"></i>
+                    <span>Istituto Tecnico Industriale Salesiano - Don Bosco</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fas fa-code"></i>
+                    <span>C++ OOP</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section class="project-main">
+        <div class="project-container">
+            <div class="project-section" data-aos="fade-up">
+                <h2>Project Overview</h2>
+                <div class="section-content">
+                    <p>This academic management system was designed to simplify how students, courses, assignments, and
+                        grades are managed in an educational environment. Students can easily register for courses,
+                        submit assignments, and track their grades. Instructors (doctors) can create and manage courses,
+                        assign tasks, and monitor student progress. The system leverages object-oriented programming and
+                        smart pointers for robust, maintainable code.</p>
+                </div>
+            </div>
+
+            <!-- Key Features -->
+            <div class="project-section" data-aos="fade-up">
+                <h2>Key Features</h2>
+                <div class="section-content">
+                    <ul>
+                        <li><b>Student and Doctor Management:</b> Secure login and sign-up for both students and
+                            instructors.</li>
+                        <li><b>Course & Assignment Tracking:</b> Create courses, enroll students, and manage assignment
+                            submissions.</li>
+                        <li><b>Real-time Academic Progress:</b> Students can track their grades, and instructors can
+                            grade assignments and monitor student performance.</li>
+                        <li><b>Dummy Data for Testing:</b> Automatically generated data to simulate a real-world
+                            academic setup.</li>
+                        <li><b>OOP & Smart Pointers:</b> Uses object-oriented programming and shared pointers for robust
+                            data management.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Technical Implementation -->
+            <div class="project-section" data-aos="fade-up">
+                <h2>Technical Implementation</h2>
+                <div class="section-content">
+                    <div class="tech-stack">
+                        <h3>Technologies & Concepts Used</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">OOP</span>
+                            <span class="tech-tag">Software Design</span>
+                            <span class="tech-tag">Smart Pointers</span>
+                            <span class="tech-tag">Academic Management</span>
+                            <span class="tech-tag">Data Structures</span>
+                        </div>
+                    </div>
+                    <div class="architecture-diagram">
+                        <h3>System Architecture</h3>
+                        <div class="diagram-container">
+                            <div class="diagram-box">
+                                <h4>Users</h4>
+                                <p>Student, Doctor (Instructor)</p>
+                                <div class="sub-modules">
+                                    <div class="sub-module">Login/Sign-up</div>
+                                    <div class="sub-module">Profile Management</div>
+                                </div>
+                            </div>
+                            <div class="diagram-arrow">→</div>
+                            <div class="diagram-box">
+                                <h4>Courses</h4>
+                                <p>Course Management</p>
+                                <div class="sub-modules">
+                                    <div class="sub-module">Create/Enroll</div>
+                                    <div class="sub-module">Assignment Management</div>
+                                </div>
+                            </div>
+                            <div class="diagram-arrow">→</div>
+                            <div class="diagram-box">
+                                <h4>Assignments & Grades</h4>
+                                <p>Submission & Evaluation</p>
+                                <div class="sub-modules">
+                                    <div class="sub-module">Submit Assignment</div>
+                                    <div class="sub-module">Grade Assignment</div>
+                                    <div class="sub-module">Track Progress</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery -->
+            <div class="project-section" data-aos="fade-up">
+                <h2>Project Gallery</h2>
+                <div class="section-content">
+                    <div class="project-gallery">
+                        <div class="gallery-item">
+                            <img src="1737840005150.jpg" alt="School System Screenshot">
+                            <div class="gallery-overlay">
+                                <h4>System Interface</h4>
+                                <p>Console-based interface for students and instructors</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Downloads & Resources -->
+            <div class="project-section" data-aos="fade-up">
+                <h2>Downloads & Resources</h2>
+                <div class="section-content">
+                    <div class="downloads-grid">
+                        <div class="download-item">
+                            <div class="download-icon">
+                                <i class="fas fa-download"></i>
+                            </div>
+                            <div class="download-info">
+                                <h3>Source Code</h3>
+                                <p>Complete C++ implementation with comments</p>
+                            </div>
+                            <a href="#" class="download-btn">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <div class="download-icon">
+                                <i class="fas fa-file-pdf"></i>
+                            </div>
+                            <div class="download-info">
+                                <h3>Documentation</h3>
+                                <p>Detailed project documentation and README</p>
+                            </div>
+                            <a href="#" class="download-btn">Download</a>
+                        </div>
+                        <div class="download-item">
+                            <div class="download-icon">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="download-info">
+                                <h3>Executable</h3>
+                                <p>Ready-to-run program executable</p>
+                            </div>
+                            <a href="#" class="download-btn">Download</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Learning Outcomes -->
+            <div class="project-section" data-aos="fade-up">
+                <h2>Learning Outcomes</h2>
+                <div class="section-content">
+                    <div class="outcomes-list">
+                        <div class="outcome-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h3>OOP Mastery</h3>
+                                <p>Applied object-oriented principles (encapsulation, inheritance, polymorphism,
+                                    abstraction) in a real-world project.</p>
+                            </div>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h3>Smart Pointer Usage</h3>
+                                <p>Utilized shared pointers for safe and efficient memory management.</p>
+                            </div>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h3>System Design</h3>
+                                <p>Designed a modular, extensible system for academic management.</p>
+                            </div>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h3>Problem-Solving</h3>
+                                <p>Developed solutions for user management, course enrollment, and grade tracking.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Fady Bottros Samir. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="../../index.html">Back to Portfolio</a>
+                <a href="../../index.html#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
